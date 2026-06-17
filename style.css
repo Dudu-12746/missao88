@@ -1,0 +1,59 @@
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr); /*cria 3 colunas de tamanho igual, usando a função repeat para simplificar o código*/
+    grid-template-rows: repeat(3,1fr); /*cria 3 linhas de tamanho igual, usando a função repeat para simplificar o código*/
+    width: 70%;
+    height: 1000px;
+    margin: 0 auto;
+    gap: 20px; /*adiciona um espaço entre os itens do grid*/
+
+
+}
+
+
+
+
+.londres{
+    background-color: rgb(47, 0, 255, 0.1); 
+}
+
+.brasil{
+    background-color: rgb(3, 119, 38, 0.1);
+}
+.japao{
+    background-color: blue;
+    opacity: 0.5;
+}
+.australia{
+    background-color: rgb(43, 195, 255);
+}
+.canada{
+    background-color: rgb(241, 16, 16);
+    opacity: 0.2;
+}
+.italia{
+    background-color: rgb(19, 252, 135);
+}
+.alemanha{
+    background-color: rgb(241, 150, 127);
+}
+.argentina{
+    background-color: rgb(252, 208, 12);
+}
+.espanha{
+    background-color: rgb(161, 18, 197);
+}
+
+.pais{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer; /*altera o cursor para indicar que o elemento é clicável*/
+}
+.pais:hover{
+    transform: scale(1.05); /*aumenta o tamanho do elemento em 5% quando o mouse estiver sobre ele*/
+    transition: background-color 0.3s ease;/*adiciona uma transição suave para a mudança de cor, com duração de 0.3 segundos e efeito de easing*/
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /*adiciona uma sombra ao redor do elemento para dar um efeito de destaque*/
+    opacity: 0.8; /*aumenta a opacidade do elemento para torná-lo mais visível*/
+
+}
